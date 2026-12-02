@@ -1,23 +1,23 @@
 {
-  "name": "web-search",
+  "name": "web-fetch",
   "version": "1.0.0",
-  "description": "Read-only web access (search + fetch) for the pi agent.",
+  "description": "Read-only URL fetching for the pi agent.",
   "keywords": [
     "pi-package",
     "pi",
     "pi-extension",
-    "searxng",
-    "web-search"
+    "web-fetch",
+    "fetch-url"
   ],
   "license": "MIT",
   "author": "Youpen-y",
-  "homepage": "https://github.com/Youpen-y/web-search",
+  "homepage": "https://github.com/Youpen-y/web-fetch",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Youpen-y/web-search.git"
+    "url": "git+https://github.com/Youpen-y/web-fetch.git"
   },
   "bugs": {
-    "url": "https://github.com/Youpen-y/web-search/issues"
+    "url": "https://github.com/Youpen-y/web-fetch/issues"
   },
   "type": "module",
   "dependencies": {
